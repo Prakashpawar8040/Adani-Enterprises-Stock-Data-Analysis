@@ -47,7 +47,7 @@ Data Period: [Add actual start and end dates]
 - Compared trading volume across months.
 - Examined stock performance across quarters.
 ## 8. Dashboard Screenshot
-![Adani Stock Dashboard](screenshots/dashboard_overview.png)
+![Adani Stock Dashboard](stock-data-analysis.png)
 ## 9. Project Folder Structure
 - data/ - Stock market dataset
 - dashboard/ - Power BI dashboard file
